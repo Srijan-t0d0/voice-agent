@@ -32,7 +32,7 @@ The **Try the demo** page runs the evaluated v3.3 CRM agent (`RELAY_EVALUATED_EN
 ### Quick start for reviewers (offline, about one minute, no API key, no cost)
 
 ```bash
-git clone https://github.com/abhijha8287/Group-6-DS-and-AI-Lab-Project.git && cd Group-6-DS-and-AI-Lab-Project
+git clone https://github.com/Srijan-t0d0/voice-agent.git && cd voice-agent
 bash scripts/reproduce.sh                 # tests, data validators, safety/identity/resumable checks, demo, report regeneration
 python3 scripts/demo_offline.py           # one conversation end to end: transcript, CRM changes, score
 python3 scripts/serve_text_api.py         # local JSON API on http://127.0.0.1:8080 (oracle agent)
@@ -95,8 +95,8 @@ The guards, the validation layer and the outbound gate are plain code that can o
 ## 4. Setup
 
 ```bash
-git clone https://github.com/abhijha8287/Group-6-DS-and-AI-Lab-Project.git
-cd Group-6-DS-and-AI-Lab-Project
+git clone https://github.com/Srijan-t0d0/voice-agent.git
+cd voice-agent
 python3 -m venv .venv && source .venv/bin/activate     # optional: nothing needs installing
 python3 -m pip install -r requirements.txt              # installs nothing (standard library only)
 cp .env.example .env                                    # only needed for real LLM or voice runs
