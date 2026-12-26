@@ -66,6 +66,14 @@ The research question: **is a team of specialist agents (multi-agent) worth its 
 
 ## 2. Architecture
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/voice-agent-dark.svg">
+  <img alt="One call end to end: caller, phone system that confirms identity, realtime voice agent with knowledge search, code guards, CRM, staff handoff with a case store, and the evaluator" src="docs/diagrams/voice-agent-light.svg" width="100%">
+</picture>
+
+<details>
+<summary>Component diagram (all modes, including the cascade and outbound gate)</summary>
+
 ```mermaid
 flowchart LR
     C["Caller<br/>(text, browser voice<br/>or simulated)"] -->|"text / audio"| V["Voice layer (optional)<br/>LiveKit · VAD · STT · TTS<br/>or OpenAI Realtime"]
@@ -79,6 +87,8 @@ flowchart LR
     D -.-> O
     E["Evaluator<br/>CRM diff + LLM judge"] -.-> D
 ```
+
+</details>
 
 The guards, the validation layer and the outbound gate are plain code that can only refuse, never grant. Details: [M3 architecture](milestones/M3_architecture/report.md), [M4 report §3](milestones/M4_training/report.md).
 
